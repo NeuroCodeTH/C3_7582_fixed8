@@ -1,0 +1,17 @@
+{
+  "template_columns": {
+    "5ht1a_way_hc36_savli": "5ht1a",
+    "5ht1b_p943_hc65_gallezot": "5ht1b",
+    "5ht2a_cimbi_hc29_beliveau": "5ht2a",
+    "5ht4_sb20_hc59_beliveau": "5ht4",
+    "5ht6_gsk_hc30_radhakrishnan": "5ht6",
+    "5htt_dasb_hc100_beliveau": "5htt",
+    "d1_sch23390_hc13_kaller": "d1",
+    "d2_flb457_hc37_smith": "d2",
+    "dat_fpcit_hc174_dukart_spect": "dat",
+    "gabaa-bz_flumazenil_hc16_norgaard": "gabaa_bz",
+    "mglur5_abp_hc22_rosaneto": "mglur5",
+    "vacht_feobv_hc18_aghourian_sum": "vacht",
+    "a4b2_flubatine_hc30_hillmer": "a4b2"
+  }
+}
